@@ -1,0 +1,77 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial;
+}
+
+header{
+    background:#131921;
+    color:white;
+    padding:15px 5%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    font-size:28px;
+    font-weight:bold;
+}
+
+.search-box{
+    display:flex;
+}
+
+.search-box input{
+    padding:8px;
+    width:300px;
+}
+
+.search-box button{
+    padding:8px 15px;
+    background:orange;
+    border:none;
+    cursor:pointer;
+}
+
+.hero{
+    height:300px;
+    background:linear-gradient(to right,#ff9a00,#ffcc00);
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+}
+
+.products{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+    padding:40px;
+}
+
+.card{
+    border:1px solid #ddd;
+    padding:20px;
+    text-align:center;
+}
+
+.card img{
+    width:100%;
+}
+
+.card button{
+    margin-top:10px;
+    padding:10px 20px;
+    background:#ff9900;
+    border:none;
+    cursor:pointer;
+}
+
+footer{
+    background:#131921;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
